@@ -1,6 +1,6 @@
 cask "alera" do
-  version "0.109.0"
-  sha256 "94658ab9a594f2652c4a2d12000e29f928d9988d185cef918ab31002624a7eba"
+  version "0.110.0"
+  sha256 "b57870a22250dc63531ea7d2bc4e07df4e04222adf482ab3d442565dec3eea80"
 
   url "https://github.com/leynier/alera/releases/download/v#{version}/alera-#{version}-macos.tar.gz",
       verified: "github.com/leynier/alera/"
